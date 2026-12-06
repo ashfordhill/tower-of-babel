@@ -3,6 +3,7 @@
 - [Motivation](#motivation)
   - [Why aren't people using their smartphones to their full potential?](#why-arent-people-using-their-smartphones-to-their-full-potential)
 - [Design](#design)
+  - [Scribble](#scribble)
   - [Prompt Fuel](#prompt-fuel)
   - [Prototype](#prototype)
   - [I like buttons 🐒](#i-like-buttons-)
@@ -23,11 +24,16 @@ However, I haven't seen people using them in situations like these. How come? So
 
 - Is it rude to stick your phone in someone's face to tell them to speak into it?
 
-- "People should jUsT lEaRn eNgLiSh" mentality. Why should everyone have to learn more languages just to trade? Especially when we have translation technology. Objectively, English has a lot of weaknesses as a langauge anyway. 0/10, wouldn't recommend.
+- "People should jUsT lEaRn eNgLiSh" mentality. Why should everyone have to learn more languages just to trade? Especially when we have translation technology.
 
-- People are bad at technology and they barely know how to use their smartphones. Given today's state of software and UX, can't blame 'em.
+- People are bad at using tech and they barely know how to use their smartphones. Given today's state of software and UX, can't blame 'em.
 
 ## Design
+
+### Scribble
+
+<p align="center"><img width="240" src="scribble.JPEG"></p>
+
 
 ### Prompt Fuel 
 <table>
@@ -45,16 +51,18 @@ However, I haven't seen people using them in situations like these. How come? So
 
 A countertop translator with a push-to-talk key for each person. 
 
-![](assets/countertop-translator.jpg)
-
-
-![](assets/assembly-study.png)
+<table>
+  <tr>
+    <td width="49%"><img src="assets/countertop-translator.jpg"></td>
+    <td width="49%"><img src="assets/assembly-study.png"></td>
+  </tr>
+</table>
 
 ### I like buttons 🐒
 
 >We have a touchscreen lock for our front door lock and it looks nice but I hate it, especially when wearing gloves.
 >
-> <img src="yale-lock.png" width="260"/>
+> <img src="yale-lock.png" width="120"/>
 > 
 > 👎👎👎
 
